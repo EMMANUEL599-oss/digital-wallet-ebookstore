@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Source+Sans+3:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 160 30% 6%;
+    --foreground: 40 20% 92%;
+
+    --card: 160 25% 10%;
+    --card-foreground: 40 20% 92%;
+
+    --popover: 160 25% 10%;
+    --popover-foreground: 40 20% 92%;
+
+    --primary: 45 80% 55%;
+    --primary-foreground: 160 30% 6%;
+
+    --secondary: 160 20% 16%;
+    --secondary-foreground: 40 20% 88%;
+
+    --muted: 160 15% 14%;
+    --muted-foreground: 160 10% 55%;
+
+    --accent: 160 40% 20%;
+    --accent-foreground: 40 20% 92%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 160 15% 18%;
+    --input: 160 15% 18%;
+    --ring: 45 80% 55%;
+
+    --radius: 0.75rem;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Source Sans 3', sans-serif;
+
+    --gold-gradient: linear-gradient(135deg, hsl(45 80% 55%), hsl(38 70% 45%));
+    --green-gradient: linear-gradient(180deg, hsl(160 30% 8%), hsl(160 30% 4%));
+    --shadow-gold: 0 4px 20px -4px hsl(45 80% 55% / 0.25);
+    --shadow-card: 0 8px 32px -8px hsl(0 0% 0% / 0.4);
+
+    --sidebar-background: 160 25% 10%;
+    --sidebar-foreground: 40 20% 92%;
+    --sidebar-primary: 45 80% 55%;
+    --sidebar-primary-foreground: 160 30% 6%;
+    --sidebar-accent: 160 40% 20%;
+    --sidebar-accent-foreground: 40 20% 92%;
+    --sidebar-border: 160 15% 18%;
+    --sidebar-ring: 45 80% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+  .gold-gradient {
+    background: var(--gold-gradient);
+  }
+  .green-gradient {
+    background: var(--green-gradient);
+  }
+  .shadow-gold {
+    box-shadow: var(--shadow-gold);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .no-select {
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+}
